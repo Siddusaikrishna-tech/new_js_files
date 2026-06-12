@@ -16,8 +16,7 @@ const server = http.createServer((req,res)=>{
     res.end(`
         <h1>OOPS!<h1>
         <p>w can't find what you are looking for</p>
-        <a href= "/"> back home </a>
-        `)
+        <a href= "/"> back home </a>`
+    )
 })
-
 server.listen(5000)

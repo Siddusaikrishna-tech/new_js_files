@@ -4,4 +4,4 @@ const secret= "no sharing";
 const name1= "tulasi";
 const name2="karthik";
 
-module.exports={name1,name2};
+module.exports = {name1,name2};
